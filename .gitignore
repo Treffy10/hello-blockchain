@@ -1,0 +1,6 @@
+# Terraform
+*.tf
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
